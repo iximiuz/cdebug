@@ -10,3 +10,8 @@ updates:
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
+
+  - package-ecosystem: "github-actions" # Also updates .github/workflows/actions.lock
+    directory: "/"
+    schedule:
+      interval: "weekly"

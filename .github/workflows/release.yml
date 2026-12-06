@@ -11,23 +11,26 @@ permissions:
 jobs:
   release:
     runs-on: ubuntu-latest
+    environment: release
     steps:
       - name: Checkout code
         uses: actions/checkout@v5.1.0
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Set up Go
         uses: actions/setup-go@v6.5.0
         with:
           go-version-file: go.mod
-          cache: true
+          # A release build must not start from a cache that another run saved.
+          cache: false
 
       - name: Install GoReleaser
         uses: goreleaser/goreleaser-action@v6.4.0
         with:
           distribution: goreleaser
-          version: '~> v2'
+          version: 'v2.20.5'
           install-only: true
 
       - name: Run GoReleaser
