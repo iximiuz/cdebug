@@ -27,7 +27,7 @@ jobs:
           cache: false
 
       - name: Install GoReleaser
-        uses: goreleaser/goreleaser-action@v6.4.0
+        uses: goreleaser/goreleaser-action@v7.3.0
         with:
           distribution: goreleaser
           version: 'v2.20.5'
