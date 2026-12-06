@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/release.yml':
         - 'actions/checkout@v5.1.0'
-        - 'actions/setup-go@v6.5.0'
+        - 'actions/setup-go@v7.1.0'
         - 'goreleaser/goreleaser-action@v6.4.0'
     '.github/workflows/test.yml':
         - 'actions/checkout@v4.4.0'
@@ -21,9 +21,9 @@ dependencies:
         commit: 'sha1-fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/setup-go@v6.5.0':
-        ref: 'v6.5.0'
-        commit: 'sha1-924ae3a1cded613372ab5595356fb5720e22ba16'
+    'actions/setup-go@v7.1.0':
+        ref: 'v7.1.0'
+        commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
     'dagger/dagger-for-github@v8.2.0':
