@@ -1,6 +1,6 @@
 module github.com/iximiuz/cdebug
 
-go 1.25.0
+go 1.26.0
 
 require (
 	github.com/containerd/console v1.0.5
@@ -16,7 +16,7 @@ require (
 	github.com/opencontainers/runtime-spec v1.3.0
 	github.com/sirupsen/logrus v1.9.4
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/sys v0.40.0
+	golang.org/x/sys v0.50.0
 	gotest.tools v2.2.0+incompatible
 	gotest.tools/v3 v3.4.0
 	k8s.io/api v0.35.0
